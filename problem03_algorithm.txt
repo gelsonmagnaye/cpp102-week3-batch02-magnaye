@@ -1,0 +1,6 @@
+Start.
+Type the price per notebook.
+Type the quantity of the notebook.
+Multiply the price per notebook to quantity of the notebooks.
+Display the product.
+End.

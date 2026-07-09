@@ -1,0 +1,6 @@
+Start.
+Type the base of the triangle.
+Type the height of the triangle.
+Divide 1/2 to the Bae and height of the triangle.
+Display result.
+End.

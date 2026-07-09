@@ -1,0 +1,8 @@
+Start.
+Input the daily allowance 
+Input the number of days 
+Input the chore bonuses
+Add the daily allowance, number of days and chore bonuses
+Multiply the sum of the three to 7 
+Display the total weekly allowance.
+End.

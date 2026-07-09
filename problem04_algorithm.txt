@@ -1,0 +1,8 @@
+Start.
+INPUT the score 1.
+Input the score 2.
+Input the score 3.
+Add the score 1,2,3.
+Divide the sum to 3
+Display the average.
+End.

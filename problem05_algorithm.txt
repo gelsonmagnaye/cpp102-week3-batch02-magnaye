@@ -1,0 +1,11 @@
+Start.
+Input the price and quantity of three items.
+Input price of item1 and quantity of item1.
+Input price of item2 and quanitty of item2.
+Input price of item3 and quantity of item3.
+Multiply the price item1 to the quantity of item1.
+Multiply the price item2 to the quantity of item2.
+Multiply the price item3 to the quantity of item3.
+Add the total value of item 1, item 2, and item 3.
+Display the sum.
+End.

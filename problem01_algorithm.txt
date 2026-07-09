@@ -1,0 +1,6 @@
+Start.
+Type the weekly budget
+Type the total expenses
+Subtract weekly budget to total expenses
+Display remaining balance
+End.
