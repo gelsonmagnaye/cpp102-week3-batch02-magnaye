@@ -1,0 +1,10 @@
+Start.
+Input attendance weighted 20%
+Input quiz average weighted 30%
+Input recitation weighted 50%
+Display attendance 
+Display quiz average
+Display recitation
+Add the attendance, quiz average, and recitation
+divide the sum of the three to 3
+End.
